@@ -6,7 +6,6 @@ import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.crypto.password.PasswordEncoder;
-import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
@@ -39,11 +38,6 @@ public class AuthController {
 
         repository.save(user);
 
-        return ResponseEntity.ok().build();
-    }
-
-    @GetMapping(path = "api/tasks")
-    public ResponseEntity<?> getTask() {
         return ResponseEntity.ok().build();
     }
 
